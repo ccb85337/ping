@@ -1,0 +1,53 @@
+<?xml version="1.0" encoding="utf-8"?>
+<LinearLayout xmlns:android="http://schemas.android.com/apk/res/android"
+    android:layout_width="match_parent"
+    android:layout_height="match_parent"
+    android:orientation="vertical" >
+
+    <LinearLayout
+        android:layout_width="fill_parent"
+        android:layout_height="wrap_content"
+        android:gravity="center_vertical">
+       <TextView
+            android:id="@+id/partinTagValue"
+            android:layout_width="0dp"
+            android:layout_height="wrap_content"
+            android:layout_weight = "7"
+            android:gravity="left"
+            android:text="123456789012345678901"
+            android:singleLine="true"
+            android:textColor="@color/orange"
+            android:textSize="13sp" />
+        <TextView
+            android:id="@+id/partinPersonName"
+            android:layout_width="0dp"
+            android:layout_height="wrap_content"
+			android:layout_weight="2"  
+			android:gravity="center"
+			android:text=""
+			android:singleLine="true"
+            android:textColor="@color/orange"
+            android:textSize="13sp" />
+        <TextView
+            android:id="@+id/partinTagState"
+            android:layout_width="0dp"
+            android:layout_height="wrap_content"
+            android:layout_weight = "2"
+            android:gravity="center"
+            android:text="待处理"
+            android:singleLine="true"
+            android:textColor="@color/orange"
+            android:textSize="13sp" />
+         <CheckBox 
+        	android:id="@+id/checkbox_show02"
+       	 	android:layout_width="0dip"
+        	android:layout_weight="1"
+        	android:layout_height="wrap_content"
+        	android:focusable="false"    
+        	android:focusableInTouchMode="false"    
+        	android:clickable="false" 
+        	android:gravity="center_horizontal"
+        />
+    </LinearLayout>
+
+</LinearLayout>

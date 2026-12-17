@@ -1,0 +1,261 @@
+<?xml version="1.0" encoding="utf-8"?>
+<LinearLayout xmlns:android="http://schemas.android.com/apk/res/android"
+    android:layout_height="match_parent"
+    android:layout_width="match_parent"
+    android:background="#ffffff"
+    android:orientation="vertical"
+    android:padding="0sp"
+    >
+    <LinearLayout 
+        android:layout_height="wrap_content"
+        android:layout_width="wrap_content"
+        android:orientation="horizontal"
+       
+        >
+        <TextView 
+           	android:layout_height="wrap_content"
+        	android:layout_width="wrap_content"
+        	android:text="盘点设置"
+        	android:textColor="#336688"
+        	android:paddingLeft="10sp"
+        	android:textSize="16sp"
+        	android:paddingTop="10sp"
+        	android:paddingBottom="10sp"
+        	android:layout_gravity="center_horizontal"
+            />
+        
+    </LinearLayout>
+    
+    <LinearLayout 
+        android:layout_height="1sp"
+        android:layout_width="match_parent"
+        android:orientation="horizontal"
+        android:background="#dddddd"
+        ></LinearLayout>
+    
+    <LinearLayout 
+        android:layout_height="300sp"
+        android:layout_width="match_parent"
+        android:orientation="horizontal"
+        
+        >
+       <LinearLayout 
+           	android:layout_height="wrap_content"
+        	android:layout_width="match_parent"
+        	android:layout_weight="1"
+        	android:orientation="vertical"
+        	
+           >
+           
+           <TextView 
+              android:layout_height="wrap_content"
+              android:layout_width="wrap_content"
+              android:text="1选择货架"
+              android:textColor="#333333"
+              android:padding="10sp"
+              />
+          <LinearLayout 
+	        android:layout_height="1sp"
+	        android:layout_width="match_parent"
+	        android:orientation="horizontal"
+	        android:background="#dddddd"
+	        ></LinearLayout>
+          
+          <LinearLayout
+		    android:layout_width="match_parent"
+		    android:layout_height="20dp"
+		    android:orientation="horizontal" 
+		    android:layout_marginLeft="10sp"
+		    android:layout_marginRight="10sp"
+		    >
+	
+		    <TextView 			   
+			    android:layout_height="20dp"
+		        android:layout_width="50sp"
+		        android:textSize="12dp"
+		        android:textColor="#777777"
+		        android:gravity="center_vertical|center"
+		        android:text="序号"
+		        
+			    />
+		    
+			<TextView 
+			    android:id="@+id/iven_posi"
+			    android:layout_height="20dp"
+		        android:layout_width="match_parent"
+		        android:layout_weight="1"
+		        android:textSize="12dp"
+		        android:textColor="#777777"
+		        android:gravity="center_vertical|center"
+		        android:text="货架"
+		       
+			    />
+			<TextView 
+			    android:id="@+id/iven_unscan"
+			    android:layout_height="20dp"
+		        android:layout_width="match_parent"
+		        android:layout_weight="1"
+		        android:textSize="12dp"
+		        android:textColor="#777777"
+		        android:gravity="center_vertical|center"
+		        android:text="未盘"
+		       
+			    />
+			</LinearLayout>
+          
+          <ListView 
+              android:id="@+id/listview_select_position"
+              android:layout_height="180sp"
+              android:layout_width="match_parent"  
+              android:divider="#dddddd"
+              android:dividerHeight="1dp" 
+              android:listSelector="@null"
+			  android:clickable="true"
+			  android:background="#ffffff"  
+			  
+			  android:paddingLeft="10sp" 
+			  android:paddingRight="10sp" 
+			  android:paddingBottom="10sp"   
+              ></ListView>
+          <LinearLayout 
+        	android:layout_height="1sp"
+        	android:layout_width="match_parent"
+        	android:orientation="horizontal"
+        	android:background="#dddddd"
+        	></LinearLayout>
+          <Button 
+              android:id="@+id/select_all_positions"
+              android:layout_height="wrap_content"
+              android:layout_width="match_parent" 
+              android:text="全选" 
+              android:background="@drawable/btn_style_white"
+              android:layout_marginTop="10sp"
+              android:layout_marginLeft="10sp"
+              android:layout_marginRight="10sp"
+              />
+       </LinearLayout>
+       
+       <LinearLayout 
+        	android:layout_height="match_parent"
+        	android:layout_width="1sp"
+        	android:orientation="horizontal"
+        	android:background="#dddddd"
+        ></LinearLayout>
+    
+       <LinearLayout 
+           	android:layout_height="wrap_content"
+        	android:layout_width="match_parent"
+        	android:layout_weight="2"
+        	android:orientation="vertical"
+        	
+           >
+          <TextView 
+              android:layout_height="wrap_content"
+              android:layout_width="wrap_content"
+              android:text="2选择类型"
+              android:textColor="#333333"
+              android:padding="10sp"
+              />
+          <LinearLayout 
+	        	android:layout_height="1sp"
+	        	android:layout_width="match_parent"
+	        	android:orientation="horizontal"
+	        	android:background="#dddddd"
+	        ></LinearLayout>
+           <RadioGroup 
+               android:id="@+id/grp_select_data"
+               android:layout_height="wrap_content"
+               android:layout_width="match_parent"
+               android:padding="10sp"
+               >
+               <RadioButton 
+                    android:id="@+id/show_all"
+               		android:layout_height="40sp"
+               		android:layout_width="match_parent"
+               		android:text="全部"
+               		android:background="@drawable/background_radiobutton_inven"
+               		android:textColor="@color/color_radiobutton_inven"
+               		android:checked="true"
+               		android:button="@null"  
+               		
+               		android:gravity="center"
+                   />
+               <RadioButton 
+                   android:id="@+id/show_unscan"
+               		android:layout_height="40sp"
+               		android:layout_width="match_parent"
+               		android:text="未盘点"
+               		android:background="@drawable/background_radiobutton_inven"
+               		android:textColor="@color/color_radiobutton_inven"
+               		android:button="@null"  
+               		
+               		android:gravity="center"
+               		android:layout_marginTop="10sp"
+                   />
+               <RadioButton 
+                   android:id="@+id/show_scan"
+               		android:layout_height="40sp"
+               		android:layout_width="match_parent"
+               		android:text="已盘点"
+               		android:background="@drawable/background_radiobutton_inven"
+               		android:textColor="@color/color_radiobutton_inven"
+               		android:button="@null"  
+               		
+               		android:gravity="center"
+               		android:layout_marginTop="10sp"
+                   />
+              
+           </RadioGroup>
+           
+       </LinearLayout>
+    </LinearLayout>
+    
+    <LinearLayout 
+        android:layout_height="1sp"
+        android:layout_width="match_parent"
+        android:orientation="horizontal"
+        android:background="#dddddd"
+        ></LinearLayout>
+    <LinearLayout 
+        android:layout_height="wrap_content"
+       	android:layout_width="match_parent"
+        android:orientation="horizontal"
+        >
+        <TextView 
+            android:id="@+id/info"
+            android:layout_height="wrap_content"
+            android:layout_width="match_parent"
+            android:padding="10sp"
+            android:textColor="#ff0000"
+            android:background="#ffffdd"
+            android:textSize="18sp"
+            android:text="选中所有层并显示层中的全部数据"
+            />
+    </LinearLayout>
+    <LinearLayout 
+        android:layout_height="1sp"
+        android:layout_width="match_parent"
+        android:orientation="horizontal"
+        android:background="#dddddd"
+        ></LinearLayout>
+    
+    <RelativeLayout 
+        android:layout_height="100sp"
+        android:layout_width="match_parent"
+        android:orientation="horizontal"
+        android:padding="10sp"
+        >
+        <Button 
+            android:id="@+id/save"
+            android:layout_height="50sp"
+            android:layout_width="match_parent"           
+            android:text="保存设置"
+            android:background="@drawable/btn_style_white"
+            android:layout_centerInParent="true"
+            android:paddingLeft="10sp"
+            android:paddingRight="10sp"
+            android:paddingTop="10sp"
+            android:paddingBottom="10sp"          
+            />
+    </RelativeLayout>
+</LinearLayout>

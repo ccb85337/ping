@@ -1,0 +1,101 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+
+    <string name="app_name">智能物管</string>
+    <string name="action_settings">设置</string>
+    <string name="ipInfo">10.14.22.211:80</string>
+    <string name="soft_update_no">已经是最新版本</string>
+    <string name="soft_update_title">软件更新</string>
+    <string name="soft_update_info">检测软件，立即更新吗</string>
+    <string name="soft_update_updatebtn">更新</string>
+    <string name="soft_update_later">稍后更新</string>
+    <string name="soft_updating">正在更新</string>
+    <string name="soft_update_cancel">取消</string>
+    <string name="div">/</string>
+    <string name="logPath">/IPMSLogFiles</string>
+    <string name="logfile">/IPMSLogFiles/logFile.txt</string>
+
+    <string name="gdIn">入库</string>
+    <string name="gdOut">出库</string>
+    <string name="gdBorrow">借出</string>
+    <string name="gdReturn">归还</string>
+    <string name="gdTransfer">调拨</string>
+    <string name="gdInventory">盘点</string>
+    <string name="gdFind">查找</string>
+    <string name="gdBinding">仓位绑定</string>
+
+    <string name="accIn">资料入库</string>
+    <string name="accOut">资料出库</string>
+    <string name="accBorrow">调阅借出</string>
+    <string name="accReturn">调阅归还</string>
+    <string name="accDestroy">销户归档</string>
+    <string name="accInventory">仓库盘点</string>
+    <string name="accSearch">查询</string>
+    <string name="accBinding">仓位绑定</string>
+    <string name="accTransfer">调拨</string>
+    <string name="exit">退出</string>
+    <string name="accSettingAdvance">高级设置</string>
+
+    <string name="billIn">票据入库</string>
+    <string name="billAdd">资料补充</string>
+    <string name="billOut">票据出库</string>
+
+
+    <string name="PLIn">入库</string>
+    <string name="PLOut">出库</string>
+    <string name="PLBorrow">借出</string>
+    <string name="PLReturn">归还</string>
+    <string name="PLTransfer">移库</string>
+    <string name="PLInventory">盘点</string>
+    <string name="PLSearch">查询</string>
+
+    <string name="tvPtr">地&#160;&#160;&#160;&#160;&#160;&#160;&#160;&#160;址：</string>
+    <string-array name="arrayAntiQ">
+        <item>0</item>
+        <item>1</item>
+        <item>2</item>
+        <item>3</item>
+        <item>4</item>
+        <item>5</item>
+        <item>6</item>
+        <item>7</item>
+        <item>8</item>
+        <item>9</item>
+        <item>10</item>
+        <item>11</item>
+        <item>12</item>
+        <item>13</item>
+        <item>14</item>
+        <item>15</item>
+    </string-array>
+
+    <string-array name="arrayPower">
+        <item>5</item>
+        <item>6</item>
+        <item>7</item>
+        <item>8</item>
+        <item>9</item>
+        <item>10</item>
+        <item>11</item>
+        <item>12</item>
+        <item>13</item>
+        <item>14</item>
+        <item>15</item>
+        <item>16</item>
+        <item>17</item>
+        <item>18</item>
+        <item>19</item>
+        <item>20</item>
+        <item>21</item>
+        <item>22</item>
+        <item>23</item>
+        <item>24</item>
+        <item>25</item>
+        <item>26</item>
+        <item>27</item>
+        <item>28</item>
+        <item>29</item>
+        <item>30</item>
+    </string-array>
+
+</resources>

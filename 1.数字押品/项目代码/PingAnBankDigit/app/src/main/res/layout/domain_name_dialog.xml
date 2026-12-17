@@ -1,0 +1,76 @@
+<?xml version="1.0" encoding="utf-8"?>
+<LinearLayout xmlns:android="http://schemas.android.com/apk/res/android"
+    android:id="@+id/domain_name_layout"
+    android:layout_width="280dp"
+    android:layout_height="wrap_content"
+    android:layout_gravity="bottom"
+    android:gravity="center_horizontal"
+    android:orientation="vertical"
+    android:padding="15dip"
+    android:background="@drawable/confirm_dialog_bg20" >
+
+    <TextView
+        android:layout_width="wrap_content"
+        android:layout_height="wrap_content"
+        android:layout_marginTop="4dp"
+        android:padding="5dp"
+        android:textColor="#333"
+        android:textSize="20sp"
+        android:text="域名设置" />
+
+    <TextView
+        android:layout_width="wrap_content"
+        android:layout_height="wrap_content"
+        android:textColor="#333"
+        android:layout_marginTop="1dp"
+        android:padding="10dp"
+        android:textSize="16sp"
+        android:gravity="center_horizontal"
+        android:text="输入域名" />
+
+    <EditText
+        android:id="@+id/domain_name_edittext"
+        android:layout_width="fill_parent"
+        android:layout_height="wrap_content"
+        android:textColor="#333"
+        android:layout_marginTop="1dp"
+        android:padding="10dp"
+        android:text=""
+        android:textSize="16sp"
+        android:gravity="center_horizontal"/>
+
+
+    <LinearLayout
+        android:layout_width="wrap_content"
+        android:layout_height="wrap_content"
+        android:layout_marginTop="33dp"
+        android:layout_marginBottom="8dp"
+        >
+
+        <Button
+            android:id="@+id/domain_name_sureBtn"
+            android:layout_width="110dp"
+            android:layout_height="wrap_content"
+            android:text="确定"
+            android:textSize="16sp"
+            android:textColor="#fff"
+            android:background="@drawable/btn_style_green"
+            android:gravity="center"
+            android:onClick="IpPortSureBtnOnClick"
+            />
+
+        <Button
+            android:id="@+id/domain_name_exitBtn"
+            android:layout_width="110dp"
+            android:layout_height="wrap_content"
+            android:layout_marginLeft="10dp"
+            android:text="取消"
+            android:textSize="16sp"
+            android:textColor="#333"
+            android:background="@drawable/btn_style_white"
+            android:gravity="center"
+            android:onClick="DomainNameExitBtnOnClick"
+            />
+    </LinearLayout>
+
+</LinearLayout>

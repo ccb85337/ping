@@ -1,0 +1,110 @@
+<?xml version="1.0" encoding="utf-8"?>
+<LinearLayout xmlns:android="http://schemas.android.com/apk/res/android"
+    android:layout_height="wrap_content"
+    android:layout_width="match_parent"
+    android:background="#ffffff"
+    android:orientation="vertical"
+    android:padding="0sp"
+    >
+    <LinearLayout 
+        android:layout_height="wrap_content"
+        android:layout_width="wrap_content"
+        android:orientation="horizontal"       
+        >
+        <TextView 
+           	android:layout_height="wrap_content"
+        	android:layout_width="wrap_content"
+        	android:text="实物盘点中......"
+        	android:textColor="#FF5500"
+        	android:paddingLeft="10sp"
+        	android:textSize="24sp"
+        	android:paddingTop="10sp"
+        	android:paddingBottom="10sp"
+        	android:layout_gravity="center_horizontal"
+            />
+        
+    </LinearLayout>
+    
+    <LinearLayout 
+        android:layout_height="1sp"
+        android:layout_width="match_parent"
+        android:orientation="horizontal"
+        android:background="#dddddd"
+        ></LinearLayout>
+    
+    
+    <RelativeLayout 
+        android:layout_height="wrap_content"
+        android:layout_width="wrap_content"
+        android:padding="10sp"
+        >
+        <TextView 
+            android:layout_height="wrap_content"
+            android:layout_width="wrap_content"
+            android:id="@+id/time_count"
+            android:layout_alignParentLeft="true"
+            android:text="world"
+            android:textColor="#111111"
+            android:textSize="20sp"
+            />
+         <TextView 
+            android:layout_height="wrap_content"
+            android:layout_width="wrap_content"
+            android:id="@+id/tags_count"
+            android:layout_alignParentRight="true"
+            android:text="hello"
+            android:textColor="#111111"
+            android:textSize="20sp"
+            />
+        
+    </RelativeLayout>
+    <LinearLayout 
+        android:layout_height="1sp"
+        android:layout_width="match_parent"
+        android:orientation="horizontal"
+        android:background="#dddddd"
+        ></LinearLayout>
+    
+    <LinearLayout
+         android:layout_height="wrap_content"
+	     android:layout_width="fill_parent"
+	     android:background="#fae6e6"
+	      >
+		    <TextView 
+		        android:layout_height="wrap_content"
+		        android:layout_width="fill_parent"
+		        android:layout_margin="10sp"
+		        android:text='盘点实物指的是盘点到实物数量，盘点任务中实物总数参看左下角斜杠“/”后的数值。按“停止”查看并更新该盘点任务进程。'
+		        android:textColor="#ff5555"
+		        android:background="#fae6e6"
+		        />
+    </LinearLayout>
+    
+    <LinearLayout 
+        android:layout_height="1sp"
+        android:layout_width="match_parent"
+        android:orientation="horizontal"
+        android:background="#dddddd"
+        ></LinearLayout>
+
+    
+    <RelativeLayout 
+        android:layout_height="wrap_content"
+        android:layout_width="match_parent"
+        android:orientation="horizontal"
+       	android:layout_margin="10sp"
+        >
+        <Button 
+            android:id="@+id/stop"
+            android:layout_height="50sp"
+            android:layout_width="match_parent"           
+            android:text="停止(F2)"
+            android:background="@drawable/btn_style_white"
+            android:layout_centerInParent="true"
+            android:paddingLeft="10sp"
+            android:paddingRight="10sp"
+            android:paddingTop="10sp"
+            android:paddingBottom="10sp"          
+            />
+    </RelativeLayout>
+</LinearLayout>

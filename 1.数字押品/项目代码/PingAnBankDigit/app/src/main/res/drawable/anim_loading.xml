@@ -1,0 +1,40 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<animation-list xmlns:android="http://schemas.android.com/apk/res/android"
+                android:oneshot="false">
+    <item android:duration="100">
+        <layer-list>
+            <item android:drawable="@drawable/qvip_pay_loading_01" />
+            <item android:drawable="@drawable/qvip_pay_loading_02" />
+        </layer-list>
+    </item>
+    <item android:duration="100">
+        <layer-list>
+            <item android:drawable="@drawable/qvip_pay_loading_03" />
+            <item android:drawable="@drawable/qvip_pay_loading_04" />
+        </layer-list>
+    </item>
+    <item android:duration="100">
+        <layer-list>
+            <item android:drawable="@drawable/qvip_pay_loading_05" />
+            <item android:drawable="@drawable/qvip_pay_loading_06" />
+        </layer-list>
+    </item>
+    <item android:duration="100">
+        <layer-list>
+            <item android:drawable="@drawable/qvip_pay_loading_07" />
+            <item android:drawable="@drawable/qvip_pay_loading_08" />
+        </layer-list>
+    </item>
+    <item android:duration="100">
+        <layer-list>
+            <item android:drawable="@drawable/qvip_pay_loading_09" />
+            <item android:drawable="@drawable/qvip_pay_loading_10" />
+        </layer-list>
+    </item>
+    <item android:duration="100">
+        <layer-list>
+            <item android:drawable="@drawable/qvip_pay_loading_11" />
+            <item android:drawable="@drawable/qvip_pay_loading_12" />
+        </layer-list>
+    </item>
+</animation-list>

@@ -1,0 +1,148 @@
+<?xml version="1.0" encoding="utf-8"?>
+<RelativeLayout xmlns:android="http://schemas.android.com/apk/res/android"
+    android:layout_width="match_parent"
+    android:layout_height="match_parent"
+    android:background="#dcdcdc"
+    android:orientation="vertical"
+    android:padding="0dp" >
+
+    <LinearLayout
+        android:id="@+id/LL1"
+        android:layout_width="fill_parent"
+        android:layout_height="50dp"
+        android:layout_alignParentTop="true"
+        android:layout_marginLeft="0dp"
+        android:layout_marginRight="0dp"
+        android:background="#ffffff"
+        android:gravity="center_vertical"
+        android:orientation="horizontal" >
+
+        <Button
+            android:id="@+id/BtnBack"
+            android:layout_width="0dp"
+            android:layout_height="fill_parent"
+            android:layout_weight="1.5"
+            android:background="@drawable/btn_background_acc_backbtn"
+            android:drawableLeft="@drawable/icon_back_to_parent_right_arrow"
+            android:gravity="center|right"
+            android:paddingRight="15dp"
+            android:text="返回"
+            android:textColor="#ACAEB2"
+            android:textSize="14sp" />
+
+        <TextView
+            android:id="@+id/inputTitle"
+            android:layout_width="0dp"
+            android:layout_height="wrap_content"
+            android:layout_weight="4"
+            android:gravity="center"
+            android:text="公贷押品管理"
+            android:textColor="#ff6600"
+            android:textSize="20sp" />
+
+        <Button
+            android:id="@+id/BtnShowRevoke"
+            android:layout_width="0dp"
+            android:layout_height="fill_parent"
+            android:layout_weight="1.5"
+            android:background="#ffffff"
+            android:text="撤销"
+            android:textColor="#F24C51"
+            android:textSize="14sp" />
+    </LinearLayout>
+
+   <LinearLayout
+        android:id="@+id/TvInfoCon"
+        android:layout_width="match_parent"
+        android:layout_height="wrap_content"
+        android:layout_below="@id/LL1"
+        android:orientation="horizontal" >
+    </LinearLayout>
+
+    <RelativeLayout
+        android:id="@+id/insh_rel1"
+        android:layout_width="fill_parent"
+        android:layout_height="wrap_content"
+        android:layout_below="@id/TvInfoCon"
+        android:background="#ff5500"
+        android:paddingLeft="2dp"
+        android:paddingRight="2dp" 
+        android:paddingTop="8dp"
+        android:paddingBottom="8dp">
+        <TextView 
+            android:id="@+id/TvTaskListTitleInfo"
+            android:layout_width="wrap_content"
+            android:layout_height="wrap_content"
+            android:text="my name is lilei"
+            android:textColor="#FFFFFF"
+            android:textStyle="bold"
+            />
+        <Button
+            android:id="@+id/BtnRefresh"
+        	android:layout_width="wrap_content"
+            android:layout_height="wrap_content"
+            android:text="刷新"
+            android:textColor="#ffffff"
+            android:layout_alignParentRight="true"
+            android:background="@null"
+            android:layout_centerVertical="true"
+            android:paddingLeft="10dp"
+            android:paddingRight="10dp"
+            ></Button>
+    </RelativeLayout>
+
+    <RelativeLayout
+        android:id="@+id/insh_rl5"
+        android:layout_width="fill_parent"
+        android:layout_height="wrap_content"
+        android:layout_above="@+id/myRevokePanel"
+        android:layout_below="@id/insh_rel1"
+        android:paddingBottom="0dp"
+        android:paddingLeft="2dp"
+        android:paddingRight="2dp" >
+
+        <!-- 分割线 -->
+
+        <ListView
+            android:id="@+id/LvLoan"
+            android:layout_width="fill_parent"
+            android:layout_height="fill_parent"
+            android:divider="#00000000"
+            android:dividerHeight="4dp"
+            android:listSelector="@null" />
+    </RelativeLayout>
+
+    <LinearLayout 
+	    android:id="@+id/myRevokePanel"
+	    android:layout_alignParentBottom="true"
+	    android:layout_height="wrap_content"
+	    android:layout_width="match_parent"
+	    android:background="#F24A4E"
+	    android:padding="8dp"
+		android:visibility="gone"
+	    >
+	    <TextView 
+	        android:id="@+id/TvRevokeInfo"
+	        android:layout_height="wrap_content"
+	    	android:layout_width="match_parent"
+	    	android:layout_weight="1"
+	    	android:text="请选择需要撤销的申请单"
+	    	android:textColor="#ffffff"
+	        />
+	    <Button 
+	        android:id="@+id/BtnRevokeSubmit"
+	        android:onClick="submitRevoke"
+	        android:layout_height="wrap_content"
+	    	android:layout_width="match_parent"
+	    	android:layout_weight="2"
+	    	android:text="确定"
+	    	android:textColor="#ff0000"
+	    	android:background="@drawable/btn_style_white"
+	        />
+	</LinearLayout>
+
+    <!-- 数据加载中动画界面 -->
+
+    <include layout="@layout/animation_loading" />
+
+</RelativeLayout>

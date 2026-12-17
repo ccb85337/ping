@@ -1,0 +1,274 @@
+<?xml version="1.0" encoding="utf-8"?>
+<RelativeLayout xmlns:android="http://schemas.android.com/apk/res/android"
+    android:layout_width="match_parent"
+    android:layout_height="match_parent"
+    android:background="#ffffff"
+    android:orientation="vertical" >
+
+    <LinearLayout
+        android:id="@+id/LL1"
+        android:layout_width="fill_parent"
+        android:layout_height="50dp"
+        android:layout_alignParentTop="true"
+        android:layout_marginLeft="0dp"
+        android:layout_marginRight="0dp"
+        android:background="#ffffff"
+        android:gravity="center_vertical"
+        android:orientation="horizontal" >
+
+        <Button
+            android:id="@+id/BtnBackToFront"
+            android:layout_width="0dp"
+            android:layout_height="fill_parent"
+            android:layout_weight="1.5"
+            android:background="@drawable/btn_background_acc_backbtn"
+            android:drawableLeft="@drawable/icon_back_to_parent_right_arrow"
+            android:gravity="center|right"
+            android:paddingRight="15dp"
+            android:text="退出"
+            android:textColor="#ACAEB2"
+            android:textSize="14sp" />
+
+        <Button
+            android:layout_width="0dp"
+            android:layout_height="wrap_content"
+            android:layout_weight="1.5"
+            android:background="#ffffff"
+            android:text=""
+            android:textColor="#ffffff"
+            android:textSize="20sp" />
+
+        <TextView
+            android:id="@+id/inputTitle"
+            android:layout_width="0dp"
+            android:layout_height="wrap_content"
+            android:layout_weight="4"
+            android:gravity="center"
+            android:text=""
+            android:textColor="#ff6600"
+            android:textSize="20sp" />
+    </LinearLayout>
+
+    <LinearLayout
+        android:layout_width="wrap_content"
+        android:layout_height="wrap_content"
+        android:layout_centerInParent="true"
+        android:orientation="vertical" >
+
+        <LinearLayout
+            android:layout_width="wrap_content"
+            android:layout_height="wrap_content"
+            android:orientation="horizontal" >
+
+            <RelativeLayout
+                android:layout_width="wrap_content"
+                android:layout_height="wrap_content"
+                android:orientation="vertical"
+                android:padding="10sp" >
+
+                <Button
+                    android:id="@+id/BtnGeDai"
+                    android:layout_width="100sp"
+                    android:layout_height="100sp"
+                    android:layout_centerInParent="true"
+                    android:background="@drawable/bg_acc_btn_rolefilter"
+                    android:padding="20sp"
+                    android:text="零售押品"
+                    android:textColor="#ffffff" />
+            </RelativeLayout>
+
+            <RelativeLayout
+                android:layout_width="wrap_content"
+                android:layout_height="wrap_content"
+                android:orientation="vertical"
+                android:padding="10sp" >
+
+                <Button
+                    android:id="@+id/BtnZhangHuZiLiao"
+                    android:layout_width="100sp"
+                    android:layout_height="100sp"
+                    android:layout_centerInParent="true"
+                    android:background="@drawable/bg_acc_btn_rolefilter"
+                    android:padding="20sp"
+                    android:text="账户资料"
+                    android:textColor="#ffffff" />
+            </RelativeLayout>
+        </LinearLayout>
+
+        <LinearLayout
+            android:layout_width="wrap_content"
+            android:layout_height="wrap_content"
+            android:orientation="horizontal" >
+
+            <RelativeLayout
+                android:layout_width="wrap_content"
+                android:layout_height="wrap_content"
+                android:orientation="vertical"
+                android:padding="10sp" >
+
+                <Button
+                    android:id="@+id/BtnYinJianKa"
+                    android:layout_width="100sp"
+                    android:layout_height="100sp"
+                    android:layout_centerInParent="true"
+                    android:background="@drawable/bg_acc_btn_rolefilter"
+                    android:padding="20sp"
+                    android:text="印鉴卡"
+                    android:textColor="#ffffff" />
+            </RelativeLayout>
+
+            <RelativeLayout
+                android:layout_width="wrap_content"
+                android:layout_height="wrap_content"
+                android:orientation="vertical"
+                android:padding="10sp" >
+
+                <Button
+                    android:id="@+id/BtnPingZheng"
+                    android:layout_width="100sp"
+                    android:layout_height="100sp"
+                    android:layout_centerInParent="true"
+                    android:background="@drawable/bg_acc_btn_rolefilter"
+                    android:padding="20sp"
+                    android:text="重要空白凭证"
+                    android:textColor="#ffffff" />
+            </RelativeLayout>
+        </LinearLayout>
+
+        <LinearLayout
+            android:layout_width="wrap_content"
+            android:layout_height="wrap_content"
+            android:orientation="horizontal" >
+
+            <RelativeLayout
+                android:layout_width="wrap_content"
+                android:layout_height="wrap_content"
+                android:orientation="vertical"
+                android:padding="10sp" >
+
+                <Button
+                    android:id="@+id/BtnPiaoJu"
+                    android:layout_width="100sp"
+                    android:layout_height="100sp"
+                    android:layout_centerInParent="true"
+                    android:background="@drawable/bg_acc_btn_rolefilter"
+                    android:padding="20sp"
+                    android:text="票据"
+                    android:textColor="#ffffff" />
+            </RelativeLayout>
+
+            <RelativeLayout
+                android:layout_width="wrap_content"
+                android:layout_height="wrap_content"
+                android:orientation="vertical"
+                android:padding="10sp" >
+
+                <Button
+                    android:id="@+id/BtnPiaoJu2"
+                    android:layout_width="100sp"
+                    android:layout_height="100sp"
+                    android:layout_centerInParent="true"
+                    android:background="@drawable/bg_acc_btn_rolefilter"
+                    android:padding="20sp"
+                    android:text="商票银票"
+                    android:textColor="#ffffff" />
+            </RelativeLayout>
+        </LinearLayout>
+
+        <LinearLayout
+            android:layout_width="wrap_content"
+            android:layout_height="wrap_content"
+            android:orientation="horizontal" >
+
+            <RelativeLayout
+                android:layout_width="wrap_content"
+                android:layout_height="wrap_content"
+                android:orientation="vertical"
+                android:padding="10sp" >
+
+                <Button
+                    android:id="@+id/BtnPublicLoan"
+                    android:layout_width="100sp"
+                    android:layout_height="100sp"
+                    android:layout_centerInParent="true"
+                    android:background="@drawable/bg_acc_btn_rolefilter"
+                    android:padding="20sp"
+                    android:text="公贷"
+                    android:textColor="#ffffff" />
+
+            </RelativeLayout>
+
+            <RelativeLayout
+                android:layout_width="wrap_content"
+                android:layout_height="wrap_content"
+                android:orientation="vertical"
+                android:padding="10sp" >
+
+                <Button
+                    android:id="@+id/BtnYptz"
+                    android:layout_width="100sp"
+                    android:layout_height="100sp"
+                    android:layout_centerInParent="true"
+                    android:background="@drawable/bg_acc_btn_rolefilter"
+                    android:padding="20sp"
+                    android:text="押品台账"
+                    android:textColor="#ffffff" />
+            </RelativeLayout>
+        </LinearLayout>
+    </LinearLayout>
+
+    <LinearLayout
+        android:layout_width="wrap_content"
+        android:layout_height="wrap_content"
+        android:layout_alignParentBottom="true" >
+
+        <TextView
+            android:id="@+id/roleInfo"
+            android:layout_width="match_parent"
+            android:layout_height="20sp"
+            android:text="show your role"
+            android:textColor="#ffffff"
+            android:textSize="14sp" />
+    </LinearLayout>
+
+    <!-- 数据加载中动画界面 -->
+
+    <RelativeLayout
+        android:id="@+id/loading_con"
+        android:layout_width="match_parent"
+        android:layout_height="match_parent"
+        android:background="#66222222"
+        android:clickable="true"
+        android:visibility="gone" >
+
+        <RelativeLayout
+            android:layout_width="160sp"
+            android:layout_height="160sp"
+            android:layout_centerInParent="true"
+            android:background="@drawable/bg_loading_con" >
+
+            <View
+                android:id="@+id/directsend_loading_view"
+                android:layout_width="60dp"
+                android:layout_height="60dp"
+                android:layout_centerInParent="true"
+                android:layout_gravity="center"
+                android:background="@drawable/data_loading"
+                android:visibility="gone" />
+
+            <TextView
+                android:layout_width="match_parent"
+                android:layout_height="wrap_content"
+                android:layout_below="@id/directsend_loading_view"
+                android:layout_marginBottom="10sp"
+                android:layout_marginLeft="10sp"
+                android:layout_marginRight="10sp"
+                android:layout_marginTop="10dp"
+                android:gravity="center"
+                android:text="请稍候......"
+                android:textColor="#FFFFFF"
+                android:textSize="15dp" />
+        </RelativeLayout>
+    </RelativeLayout>
+
+</RelativeLayout>

@@ -1,0 +1,12 @@
+<?xml version="1.0" encoding="utf-8"?>
+<shape xmlns:android="http://schemas.android.com/apk/res/android">
+    <!-- 填充色为透 -->
+        <solid 
+        android:color="#FFFFFF" />
+<!-- 锚点，线 -->
+        <stroke 
+        android:width="2sp" 
+        android:color="#FF5500"
+         /> 
+          
+</shape>

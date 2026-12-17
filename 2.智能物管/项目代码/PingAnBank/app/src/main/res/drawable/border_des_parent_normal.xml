@@ -1,0 +1,16 @@
+<?xml version="1.0" encoding="utf-8"?>
+<shape xmlns:android="http://schemas.android.com/apk/res/android">
+    <!-- 填充色为透 -->
+        <solid 
+        android:color="#ff5500" />
+<!-- 锚点，线 -->
+        <stroke 
+        android:width="0.04dp" 
+        android:color="#ff5500"
+         /> 
+         <padding 
+        android:left="0.5dp" 
+        android:top="0dp" 
+        android:right="0.5dp" 
+        android:bottom="1dp" /> 
+</shape>

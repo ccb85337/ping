@@ -1,0 +1,19 @@
+在pda_version.xml文件，将<name>更改为要替换的版本名称，并在更新地址放入相对应的apk
+如下：
+<update>
+<version>XX</version>
+<name>智能物管3_X_X</name> 
+<update>
+
+注意：服务器版本名称与apk的版本要一致
+例如：智能物管3_1_9 对应 3.1.9
+          智能物管3_2_0 对应 3.2.0
+          智能物管3_2_1 对应 3.2.1
+
+
+          账号1：
+          账号yangliangyu525 
+          密码RFIDum2023060@@
+        账号2
+          账号zhouwen109 
+          密码RFIDum2023060@@

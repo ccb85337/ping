@@ -1,0 +1,131 @@
+<?xml version="1.0" encoding="utf-8"?>
+<LinearLayout xmlns:android="http://schemas.android.com/apk/res/android"
+    xmlns:tools="http://schemas.android.com/tools"
+    android:layout_width="match_parent"
+    android:layout_height="match_parent"
+    android:background="#eee"
+    android:orientation="vertical" >
+    <LinearLayout
+       android:id="@+id/LL1"
+       android:layout_width="fill_parent"
+       android:layout_height="50dp"
+       android:layout_alignParentTop="true"
+       android:layout_marginLeft="0dp"
+       android:layout_marginRight="0dp"
+       android:background="#ffffff"
+       android:gravity="center_vertical"
+       android:orientation="horizontal">
+        <Button
+           android:id="@+id/BtnBack"
+           android:layout_width="0dp"
+           android:layout_height="fill_parent"
+           android:gravity="center|right"
+           android:paddingRight="15dp"
+           android:layout_weight="1.5"
+           android:textColor="#ACAEB2"
+           android:textSize="14sp"
+           android:background="@drawable/btn_background_acc_backbtn"
+           android:text="返回"
+           android:drawableLeft="@drawable/icon_back_to_parent_right_arrow"
+           />
+      
+       
+       <TextView
+           android:id="@+id/inputTitle"
+           android:layout_width="0dp"
+           android:layout_height="wrap_content"
+           android:layout_weight="4"
+           android:gravity="center"
+           android:textColor="#ff6600"
+           android:textSize="20sp"
+           android:text="已经完成的申请单"/>
+       
+		<Button
+	      android:layout_width="0dp"
+	      android:layout_height="wrap_content"
+	      android:layout_weight="1.5"
+	      android:textColor="#ffffff"
+	      android:background="#ffffff"
+	      android:textSize="20sp"
+	      android:text=""/>
+       <!-- 
+        <ImageView
+            android:layout_width="0dp"
+            android:layout_height="wrap_content"
+            android:layout_weight="4"
+            android:src="@drawable/pinganlogo2"
+	   -->	
+		<!-- 
+        <Button
+           android:id="@+id/BtnBack"
+           android:layout_width="0dp"
+           android:layout_height="fill_parent"
+           android:gravity="center|right"
+           android:paddingRight="15dp"
+           android:layout_weight="1.5"
+           android:textColor="#ffffff"
+           android:textSize="18sp"
+           android:background="@drawable/bg_title_acc_back"
+           />
+        -->
+       
+        
+    </LinearLayout>
+    <RelativeLayout 
+   	    android:layout_height="wrap_content"
+   	    android:layout_width="match_parent"
+   	    android:id="@+id/LLinfo"
+   	   	android:layout_below="@id/LLTitle"
+   	   	android:orientation="horizontal"
+   	   	android:visibility="visible"
+   	   	android:background="#ff5500"
+   	    >
+   	    
+   	    <TextView 
+   	        android:id="@+id/TVApplyInfo"
+   	        android:layout_height="wrap_content"
+   	        android:layout_width="match_parent"
+   	        android:textColor="#ffffff"
+   	        android:textSize="14sp"
+   	        android:padding="4sp"
+   	        android:text="this show apply type"
+   	        />
+   	</RelativeLayout>
+	<androidx.viewpager.widget.ViewPager
+        android:id="@+id/viewpager"
+        android:layout_width="fill_parent"
+        android:layout_height="0dp"
+        android:layout_weight="1"
+        android:layout_above="@+id/BtnConFinish" >
+    </androidx.viewpager.widget.ViewPager>
+    
+	<LinearLayout 
+	    android:id="@+id/BtnConFinish"
+	    android:layout_height="wrap_content"
+	    android:layout_width="match_parent"
+	    android:layout_alignParentBottom="true"
+	    android:orientation="horizontal"
+	    >
+	
+	<Button 
+	    android:layout_height="wrap_content"
+	    android:layout_width="match_parent"
+	    android:layout_weight="1"
+	    android:text="已完成"
+	    android:id="@+id/BtnFinish"
+	    android:background="@drawable/bg_tab_white_press"
+	    android:textColor="#dcdcdc"
+	    android:padding="10sp"
+	    />
+	<Button 
+	    android:layout_height="wrap_content"
+	    android:layout_width="match_parent"
+	    android:layout_weight="1"
+	    android:text="未完成"
+	    android:id="@+id/BtnUnfinish"
+	    android:background="@drawable/bg_tab_white_normal"
+	    android:textColor="#dcdcdc"
+	    android:padding="10sp"
+	    />
+	</LinearLayout>
+</LinearLayout>

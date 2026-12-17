@@ -1,0 +1,141 @@
+<?xml version="1.0" encoding="utf-8"?>
+<LinearLayout xmlns:android="http://schemas.android.com/apk/res/android"
+    xmlns:app="http://schemas.android.com/apk/res-auto"
+    android:layout_width="match_parent"
+    android:layout_height="match_parent"
+    android:orientation="vertical">
+
+    <RelativeLayout
+        android:id="@+id/LL1"
+        android:layout_width="fill_parent"
+        android:layout_height="50dp"
+        android:layout_marginLeft="0dp"
+        android:layout_marginRight="0dp"
+        android:paddingRight="0dp"
+        android:background="#FFFFFF"
+        android:gravity="left"
+        android:orientation="horizontal"
+        android:layout_alignParentTop="true">
+        <TextView
+            android:id="@+id/inputTitle"
+            android:layout_width="wrap_content"
+            android:layout_height="wrap_content"
+            android:text="拍照上传"
+            android:textColor="#ff6600"
+            android:layout_centerInParent="true"
+            android:textSize="20sp"
+            />
+        <Button
+            android:id="@+id/inShReturnBtn"
+            android:layout_width="wrap_content"
+            android:layout_height="match_parent"
+            android:layout_alignParentLeft="true"
+            android:layout_centerVertical="true"
+            android:gravity="center|right"
+            android:paddingRight="15dp"
+            android:textColor="#ACAEB2"
+            android:textSize="14sp"
+            android:background="@drawable/btn_background_acc_backbtn"
+            android:text="返回"
+            android:drawableLeft="@drawable/icon_back_to_parent_right_arrow"
+            />
+    </RelativeLayout>
+
+    <RelativeLayout
+        android:layout_width="match_parent"
+        android:layout_height="wrap_content"
+        android:background="@color/colorWhite">
+        <TextView
+            android:id="@+id/tv_tip"
+            android:layout_width="match_parent"
+            android:layout_height="wrap_content"
+            android:text="请对现场进行拍照，并上传"
+            android:gravity="center"
+            android:layout_marginTop="50dp"
+            android:textColor="@color/colorBlack"/>
+        <FrameLayout
+            android:layout_width="match_parent"
+            android:layout_height="match_parent"
+            android:layout_above="@+id/ll_bottom">
+            <!--            <GridView-->
+            <!--                android:id="@+id/gv_photo"-->
+            <!--                android:layout_width="wrap_content"-->
+            <!--                android:layout_height="wrap_content"-->
+            <!--                android:columnWidth="200sp"-->
+            <!--                android:gravity="center"-->
+            <!--                android:numColumns="3"-->
+            <!--                android:stretchMode="columnWidth" />-->
+
+            <androidx.recyclerview.widget.RecyclerView
+                android:id="@+id/rv_photo"
+                android:layout_width="match_parent"
+                android:layout_height="match_parent"/>
+        </FrameLayout>
+
+        <LinearLayout
+            android:id="@+id/ll_bottom"
+            android:layout_width="match_parent"
+            android:layout_height="wrap_content"
+            android:layout_alignParentBottom="true"
+            android:background="@color/colorWhite"
+            android:gravity="center"
+            android:paddingLeft="50dp"
+            android:paddingTop="10dp"
+            android:paddingRight="50dp"
+            android:paddingBottom="10dp">
+
+            <Button
+                android:id="@+id/btn_take_photo"
+                android:layout_width="match_parent"
+                android:layout_height="40dp"
+                android:gravity="center"
+                android:text="拍照上传"
+                android:textColor="@color/colorBlack"
+                android:textSize="15dp" />
+
+        </LinearLayout>
+
+        <!-- 数据加载中动画界面 -->
+        <RelativeLayout
+            android:id="@+id/loading_con"
+            android:layout_width="match_parent"
+            android:layout_height="match_parent"
+            android:background="#66222222"
+            android:visibility="gone"
+            android:clickable="true"
+            >
+            <RelativeLayout
+                android:layout_height="160sp"
+                android:layout_width="160sp"
+                android:background="@drawable/bg_loading_con"
+                android:layout_centerInParent="true"
+                >
+                <View
+                    android:id="@+id/directsend_loading_view"
+                    android:layout_width="60dp"
+                    android:layout_height="60dp"
+                    android:layout_gravity="center"
+                    android:visibility="gone"
+                    android:background="@drawable/data_loading"
+                    android:layout_centerInParent="true"
+                    />
+                <TextView
+                    android:id="@+id/loading_info"
+                    android:layout_height="wrap_content"
+                    android:layout_width="match_parent"
+                    android:text="请稍候......"
+                    android:textColor="#FFFFFF"
+                    android:layout_below="@id/directsend_loading_view"
+                    android:layout_marginTop="10dp"
+                    android:textSize="15dp"
+                    android:gravity="center"
+                    android:layout_marginBottom="10sp"
+                    android:layout_marginLeft="10sp"
+                    android:layout_marginRight="10sp"
+                    />
+            </RelativeLayout>
+        </RelativeLayout>
+
+    </RelativeLayout>
+
+</LinearLayout>

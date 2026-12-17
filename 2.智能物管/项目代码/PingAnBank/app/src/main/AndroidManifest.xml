@@ -1,0 +1,134 @@
+<?xml version="1.0" encoding="utf-8"?>
+<manifest xmlns:android="http://schemas.android.com/apk/res/android"
+    package="com.ciric.activity"
+    android:versionCode="30"
+    android:versionName="3.1.8">
+
+    <uses-permission android:name="android.permission.VIBRATE" />
+    <uses-permission android:name="android.permission.INTERNET" /> <!-- <permission  android:name="android.permission.INTERNET"></permission> -->
+    <!-- SDCARD 读写权限 -->
+    <uses-permission android:name="android.permission.WRITE_EXTERNAL_STORAGE" />
+    <uses-permission android:name="android.permission.READ_EXTERNAL_STORAGE" /> <!-- <uses-permission android:name="android.permission.MOUNT_UNMOUNT_FILESYSTEMS" /> -->
+    <!-- 屏幕唤醒 -->
+    <uses-permission android:name="android.permission.WAKE_LOCK" />
+    <uses-permission android:name="android.permission.REQUEST_INSTALL_PACKAGES" />
+    <!-- 软件安装、卸载 -->
+    <uses-permission android:name="android.permission.RESTART_PACKAGES" />
+    <uses-permission android:name="android.permission.RECEIVE_BOOT_COMPLETED" />
+
+    <application
+        android:name=".CrashApplication"
+        android:allowBackup="true"
+        android:icon="@drawable/gv_enter_icn"
+        android:label="@string/app_name"
+        android:theme="@style/myAppTheme">
+
+        <activity
+            android:name=".LoginActivity"
+            android:label="@string/app_name"
+            android:windowSoftInputMode="stateAlwaysVisible">
+            <intent-filter>
+                <action android:name="android.intent.action.MAIN" />
+
+                <category android:name="android.intent.category.LAUNCHER" />
+            </intent-filter>
+        </activity>
+        <activity android:name=".MainActivity" />
+        <activity android:name=".CheckPlanActivity" /> <!-- <activity android:name="com.ciric.activity.InputConfirmActivity"/> -->
+        <!-- <activity android:name="com.ciric.activity.LocationConfirmActivity"/> -->
+        <activity android:name=".OutPutLibActivity" />
+        <activity android:name=".ShelveActivity" />
+        <activity android:name=".TransferActivity" /> <!-- <activity android:name="com.ciric.db.DBTestActivity"/> -->
+        <!-- <activity android:name="com.ciric.activity.ScanActivity"/> -->
+        <!-- <activity android:name="com.ciric.activity.InputScanActivity"/> -->
+        <activity android:name=".TransferTypeChooseActivity" />
+        <activity android:name=".AccInActivity" />
+        <activity android:name=".AccMenuActivity" />
+        <activity android:name=".RoleFilterActivity" />
+        <activity android:name=".AccOutActivity" />
+        <activity android:name=".AccDetailActivity" />
+        <activity android:name=".AccDestroyActivity" />
+        <activity android:name=".AccApplyListActivity" />
+        <activity android:name=".AccFinishActivity" />
+        <activity android:name=".BindPositionActivity" />
+        <activity android:name=".SettingAdvance" />
+        <activity android:name=".InventoryTaskActivity" />
+        <activity android:name=".InventoryDetailActivity" />
+        <activity android:name=".VoucherMenuActivity" />
+        <activity android:name=".VoucherDetailActivity" />
+        <activity android:name="com.ciric.module.pingzheng.InventoryActivity" />
+        <activity android:name="com.ciric.module.pingzheng.ApplyListActivity" />
+        <activity android:name=".AllocateActivity" /> <!-- <activity android:name="com.ciric.activity.RemoveHistoryData" -->
+        <!-- android:theme="@style/MyDialogStyle"/> -->
+        <activity
+            android:name=".IpPortActivity"
+            android:theme="@style/MyDialogStyle" />
+        <activity
+            android:name=".SettingActivity"
+            android:theme="@style/MyDialogStyle" />
+        <activity android:name=".InputLibActivity" />
+        <activity android:name=".PartInLibActivity" />
+        <activity android:name=".RemandMainActivity" />
+        <activity android:name=".BillMenuActivity" />
+        <activity android:name=".BillApplyListActivity" />
+        <activity android:name=".BillInActivity" />
+        <activity android:name=".BillOutActivity" />
+        <activity android:name=".BillFinishActivity" />
+        <activity android:name=".BillDetailActivity" />
+        <activity android:name="com.ciric.module.piaoju.BillInventoryTaskActivity" />
+        <activity android:name="com.ciric.module.piaoju.BillInventoryDetailActivity" />
+        <activity android:name="com.ciric.module.piaoju.BillAllocateActivity" />
+        <activity android:name=".TestRfidActivity" />
+        <activity android:name=".YjkMenuActivity" />
+        <activity
+            android:name=".Alert"
+            android:theme="@style/MyDialogStyle" />
+        <activity android:name=".SearchTagActivity" /> <!-- <activity android:name="com.ciric.appUpdate.UpdateAppActivity"/> -->
+        <activity android:name="com.ciric.module.piaoju.extend.Bill2MenuActivity" />
+        <activity android:name="com.ciric.module.piaoju.extend.Bill2ApplyListActivity" />
+        <activity android:name="com.ciric.module.piaoju.extend.Bill2InActivity" />
+        <activity android:name="com.ciric.module.piaoju.extend.Bill2OutActivity" />
+        <activity android:name="com.ciric.module.piaoju.extend.Bill2InventoryTaskActivity" />
+        <activity android:name="com.ciric.module.piaoju.extend.Bill2InventoryDetailActivity" />
+        <activity android:name="com.ciric.module.piaoju.extend.Bill2DetailActivity" />
+        <activity android:name="com.ciric.module.piaoju.extend.Bill2FinishActivity" />
+        <activity android:name="com.ciric.module.publicloan.PLMenuActivity" />
+        <activity android:name="com.ciric.module.publicloan.PLInDetailActivity" />
+        <activity android:name="com.ciric.module.publicloan.PLOutDetailActivity" />
+        <activity android:name="com.ciric.module.publicloan.PLInventoryTaskActivity" />
+        <activity android:name="com.ciric.module.publicloan.PLInventoryDetailActivity" />
+        <activity android:name="com.ciric.module.publicloan.PLDetailInfoActivity" />
+        <activity android:name="com.ciric.module.publicloan.PLBindPositionActivity" />
+        <activity android:name="com.ciric.module.publicloan.PLSearchActivity" />
+        <activity android:name="com.ciric.module.publicloan.PLTaskListActivity" />
+
+        <service android:name="com.ciric.service.UpLoadService">
+            <intent-filter>
+                <action android:name="android.intent.action.UpLoadService" />
+
+                <category android:name="android.intent.category.LAUNCHER" />
+            </intent-filter>
+        </service>
+
+        <provider
+            android:name="androidx.core.content.FileProvider"
+            android:authorities="com.ciric.activity.fileprovider"
+            android:exported="false"
+            android:grantUriPermissions="true">
+            <meta-data
+                android:name="android.support.FILE_PROVIDER_PATHS"
+                android:resource="@xml/provider_paths" />
+        </provider>
+
+        <receiver android:name="com.ciric.receiver.AppReceiver" >
+            <intent-filter>
+                <action android:name="android.intent.action.PACKAGE_ADDED" />
+                <action android:name="android.intent.action.PACKAGE_REMOVED" />
+
+                <data android:scheme="package" />
+            </intent-filter>
+        </receiver>
+
+    </application>
+
+</manifest>

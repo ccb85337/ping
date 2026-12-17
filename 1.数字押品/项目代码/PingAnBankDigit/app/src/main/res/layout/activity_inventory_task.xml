@@ -1,0 +1,189 @@
+<?xml version="1.0" encoding="utf-8"?>
+<RelativeLayout xmlns:android="http://schemas.android.com/apk/res/android"
+    android:layout_width="match_parent"
+    android:layout_height="match_parent"
+    android:padding="0dp"
+    android:orientation="vertical"
+    android:background="#ffffee" >
+    
+   <LinearLayout
+       android:id="@+id/LLTitle"
+       android:layout_width="fill_parent"
+       android:layout_height="50dp"
+       android:layout_alignParentTop="true"
+       android:layout_marginLeft="0dp"
+       android:layout_marginRight="0dp"
+       android:background="#ffffff"
+      
+       android:orientation="horizontal">
+       <Button
+	           android:id="@+id/back"
+	           android:layout_width="0dp"
+	           android:layout_height="fill_parent"
+	           android:gravity="center|right"
+	           android:paddingRight="15dp"
+	           android:layout_weight="1.5"
+	           android:textColor="#ACAEB2"
+	           android:textSize="14sp"
+	           android:background="@drawable/btn_background_acc_backbtn"
+	           android:text="返回"
+	           android:drawableLeft="@drawable/icon_back_to_parent_right_arrow"
+           />
+      
+       
+       <TextView
+           android:id="@+id/title"
+           android:layout_width="0dp"
+           android:layout_height="wrap_content"
+           android:layout_weight="4"
+           android:gravity="center"
+           android:textColor="#ff6600"
+           android:textSize="20sp"
+           android:text="盘点任务列表"/>
+       <Button
+	      android:layout_width="0dp"
+	      android:layout_height="wrap_content"
+	      android:layout_weight="1.5"
+	      android:textColor="#ffffff"
+	      android:background="#ffffff"
+	      android:textSize="20sp"
+	      android:text=""/>
+       <!-- 
+        <Button
+           android:id="@+id/inShReturnBtn"
+           android:layout_width="0dp"
+           android:layout_height="fill_parent"
+           android:gravity="center|right"
+           android:paddingRight="15dp"
+           android:layout_weight="1.5"
+           android:textColor="#ffffff"
+           android:textSize="18sp"
+           android:background="@drawable/bg_title_acc_back"
+           />
+           -->
+           
+        
+    </LinearLayout>
+ 
+
+	<RelativeLayout
+	    
+	    android:paddingBottom="5dp"
+	    android:paddingLeft="2dp"
+	    android:paddingRight="2dp"
+	    android:id="@+id/insh_rl5"
+	    android:layout_width="fill_parent"
+	    android:layout_height="wrap_content"
+	    android:layout_below="@+id/LLinfo"
+	    
+	    >
+   	    <!-- 分割线 -->	
+	    	<ListView
+	        	android:id="@+id/list"
+	        	android:layout_width="fill_parent"
+	        	android:layout_height="fill_parent"
+	        	android:divider="#aaaaaa"
+				android:dividerHeight="1px"
+				android:listSelector="#345678"
+				android:clickable="true"
+	        	 />
+	</RelativeLayout>
+	
+	
+   	<!-- 数据加载中动画界面 -->
+    <RelativeLayout 
+        android:id="@+id/loading_con"
+  		android:layout_width="match_parent"
+  		android:layout_height="match_parent"
+  		android:background="#66222222"
+		android:visibility="gone"
+		android:clickable="true"
+  		>  
+  			<RelativeLayout 
+  			    android:layout_height="160sp"
+  			    android:layout_width="160sp"
+  			    android:background="@drawable/bg_loading_con"
+  			    android:layout_centerInParent="true"
+  			    >
+	        <View
+	            android:id="@+id/directsend_loading_view"
+		        android:layout_width="60dp"
+		        android:layout_height="60dp"
+		        android:layout_gravity="center"
+		        android:visibility="gone"
+		        android:background="@drawable/data_loading"
+		        android:layout_centerInParent="true"
+			/>
+	        <TextView
+	            android:id="@+id/loading_info" 
+	            android:layout_height="wrap_content"
+	            android:layout_width="match_parent"
+	            android:text="请稍候......"
+	            android:textColor="#FFFFFF"
+	            android:layout_below="@id/directsend_loading_view"
+	            android:layout_marginTop="10dp"
+	            android:textSize="15dp"
+	            android:gravity="center"
+	            android:layout_marginBottom="10sp"
+	            android:layout_marginLeft="10sp"
+	            android:layout_marginRight="10sp"
+	            />
+	        </RelativeLayout>
+   	</RelativeLayout>
+
+	<LinearLayout
+		android:id="@+id/ll_businessType"
+		android:layout_width="match_parent"
+		android:layout_height="wrap_content"
+		android:orientation="horizontal"
+		android:background="#ff5500"
+		android:padding="5sp"
+		android:layout_below="@id/LLTitle">
+
+		<TextView
+			android:layout_width="wrap_content"
+			android:layout_height="match_parent"
+			android:gravity="center_vertical"
+			android:textColor="#ffffff"
+			android:textSize="16sp"
+			android:text="业务类型:"/>
+
+		<Spinner
+			android:id="@+id/sp_businessType"
+			android:layout_width="0dp"
+			android:layout_weight="1"
+			android:layout_marginLeft="5dp"
+			android:popupBackground="@drawable/shape_for_custom_spinner"
+			android:background="@drawable/selector_for_custom_spinner"
+			android:layout_height="match_parent"/>
+
+		<Button
+			android:id="@+id/checkBtn"
+			android:layout_width="110dp"
+			android:layout_height="35dp"
+			android:textColor="#333333"
+			android:text="查询"/>
+	</LinearLayout>
+   	
+    <RelativeLayout 
+   	    android:layout_height="wrap_content"
+   	    android:layout_width="match_parent"
+   	    android:id="@+id/LLinfo"
+   	   	android:layout_below="@id/ll_businessType"
+   	   	android:orientation="horizontal"
+   	   	android:visibility="visible"
+   	   	android:background="#ff5500"
+   	    >
+   	    
+   	    <TextView 
+   	        android:id="@+id/info"
+   	        android:layout_height="wrap_content"
+   	        android:layout_width="match_parent"
+   	        android:textColor="#ffffff"
+   	        android:textSize="16sp"
+   	        android:padding="5sp"
+   	        android:text="我的盘点任务"
+   	        />
+   	</RelativeLayout>
+	
+</RelativeLayout>

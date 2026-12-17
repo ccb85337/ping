@@ -1,0 +1,108 @@
+{
+    "retvalue": "000",
+    "msg": "²Ù×÷³É¹¦",
+    "trantime": "2017-07-24 04:30:30",
+    "plans": [
+        {
+            "pawnids": [
+                {
+                    "mortgageType": "007001",
+                    "mortgageCode": "KT9920170308000808",
+                    "rfidCode": "079800700120170713000003",
+                    "storeCode": "333333"
+                },
+                {
+                    "mortgageType": "007002",
+                    "mortgageCode": "YP9920170317000051",
+                    "rfidCode": "079800700220170717000002"
+                },
+                {
+                    "mortgageType": "007001",
+                    "mortgageCode": "KT9920170308000807",
+                    "rfidCode": "079800700120170713000002",
+                    "storeCode": "123457"
+                },
+                {
+                    "mortgageType": "007001",
+                    "mortgageCode": "YP2016021700001275",
+                    "rfidCode": "079800700120170719000001",
+                    "storeCode": "333333"
+                },
+                {
+                    "mortgageType": "007002",
+                    "mortgageCode": "KT9920170308000777",
+                    "rfidCode": "079800700220170707000002"
+                },
+                {
+                    "mortgageType": "007001",
+                    "mortgageCode": "KT9920170308000806",
+                    "rfidCode": "079800700120170712000005"
+                },
+                {
+                    "mortgageType": "007001",
+                    "mortgageCode": "YP2017071800000017",
+                    "rfidCode": "079800700120170718000004"
+                },
+                {
+                    "mortgageType": "007001",
+                    "mortgageCode": "KT9920170308000805",
+                    "rfidCode": "079800700120170710000002",
+                    "storeCode": "101810"
+                },
+                {
+                    "mortgageType": "007001",
+                    "mortgageCode": "YP2017071900000032",
+                    "rfidCode": "079800700120170719000004"
+                },
+                {
+                    "mortgageType": "007001",
+                    "mortgageCode": "KT9920170308000802",
+                    "rfidCode": "079800700120170706000009",
+                    "storeCode": "123457"
+                },
+                {
+                    "mortgageType": "007001",
+                    "mortgageCode": "YP2017071200000031",
+                    "rfidCode": "079800700120170724000002"
+                },
+                {
+                    "mortgageType": "010001",
+                    "mortgageCode": "YP2017071100000045",
+                    "rfidCode": "079801000120170724000003"
+                },
+                {
+                    "mortgageType": "007001",
+                    "mortgageCode": "KT9920170308000800",
+                    "rfidCode": "079800700120170706000007",
+                    "storeCode": "123457"
+                },
+                {
+                    "mortgageType": "007001",
+                    "mortgageCode": "KT9920170308000799",
+                    "rfidCode": "079800700120170706000006",
+                    "storeCode": "123457"
+                },
+                {
+                    "mortgageType": "007001",
+                    "mortgageCode": "KT9920170308000804",
+                    "rfidCode": "079800700120170706000010"
+                },
+                {
+                    "mortgageType": "007001",
+                    "mortgageCode": "YP9920170308000266",
+                    "rfidCode": "079800700120170627000008"
+                },
+                {
+                    "mortgageType": "007001",
+                    "mortgageCode": "KT9920170308000801",
+                    "rfidCode": "079800700120170706000008"
+                }
+            ],
+            "planname": "task1",
+            "planid": "639",
+            "number": "17",
+            "type": "00",
+            "date": "2017-07-24"
+        }
+    ]
+}

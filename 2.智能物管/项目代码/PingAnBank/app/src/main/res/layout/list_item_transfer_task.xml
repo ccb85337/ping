@@ -1,0 +1,90 @@
+<?xml version="1.0" encoding="utf-8"?>
+<LinearLayout xmlns:android="http://schemas.android.com/apk/res/android"
+    android:layout_width="match_parent"
+    android:layout_height="wrap_content"
+    android:orientation="horizontal" 
+    android:layout_marginTop="0dp"
+    android:layout_marginBottom="0dp"
+    android:paddingTop="10dp"
+    android:paddingBottom="10dp"
+    android:background="@drawable/bg_list_item_applylist">
+    <CheckBox
+   	    android:id="@+id/transfer_task"
+   	    android:layout_height="match_parent"
+        android:layout_width="wrap_content"
+        android:gravity="center_vertical|center"
+        android:clickable="false"  
+        android:focusable="false"  
+        android:focusableInTouchMode="false"  
+   	    ></CheckBox>
+    <LinearLayout 
+        android:layout_height="wrap_content"
+        android:layout_width="match_parent"
+        android:layout_weight="1"
+        android:orientation="vertical"
+        >
+		<LinearLayout 
+        	android:layout_height="wrap_content"
+        	android:layout_width="match_parent"
+        	>
+        	<TextView 
+			    android:id="@+id/transfer_task_id"
+			    android:layout_height="26dp"
+		        android:layout_width="match_parent"
+		        android:layout_weight="1"
+		        android:textSize="15dp"
+		        android:textColor="#444444"
+		        android:gravity="center_vertical|left"
+		        android:textStyle="bold"
+			    />        
+    	</LinearLayout>
+     	<LinearLayout 
+        	android:layout_height="wrap_content"
+        	android:layout_width="match_parent"
+        	android:orientation="horizontal"
+        	>
+        	<TextView 
+			    android:layout_height="20dp"
+		        android:layout_width="wrap_content"
+		        android:text="数量："
+		        android:textSize="15dp"
+		        android:textColor="#999999"
+		        android:gravity="center_vertical|right"
+		       
+			    />
+        	<TextView 
+			    android:id="@+id/plan_number"
+			    android:layout_height="20dp"
+		        android:layout_width="match_parent"
+		        android:layout_weight="1"
+		        android:textSize="15dp"
+		        android:textColor="#444444"
+		        android:gravity="center_vertical|left"
+		       
+			    />
+        	
+        	<TextView 
+			    android:layout_height="20dp"
+		        android:layout_width="wrap_content"
+		        android:text="状态："
+		        android:textSize="15dp"
+		        android:textColor="#999999"
+		        android:gravity="center_vertical|right"
+		       
+			    />
+        	
+			<TextView 
+			    android:id="@+id/plan_state"
+			    android:layout_height="20dp"
+		        android:layout_width="match_parent"
+		        android:layout_weight="1"
+		        android:textSize="15dp"
+		        android:textColor="#444444"
+		        android:gravity="center_vertical|left"
+		        android:text="未处理"
+			    />
+        
+    	</LinearLayout>
+        
+    </LinearLayout>	
+</LinearLayout>

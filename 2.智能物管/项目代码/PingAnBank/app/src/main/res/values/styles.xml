@@ -1,0 +1,77 @@
+<resources xmlns:android="http://schemas.android.com/apk/res/android">
+<style name="AppTheme" parent="android:Theme.Light" /> 
+
+	<style name="Anim_style2" parent="android:Theme.NoTitleBar">         
+       <item name="android:windowAnimationStyle">@style/AnimFade</item>       
+	</style> 
+
+	<style name="AnimFade" parent="@android:style/Animation.Activity">  
+    	<item name="android:activityOpenEnterAnimation">@anim/fade_in</item>  
+    	<item name="android:activityOpenExitAnimation">@anim/hold</item>        
+    	<item name="android:activityCloseEnterAnimation">@anim/fade_in</item>  
+    	<item name="android:activityCloseExitAnimation">@anim/fade_out</item> 
+	</style>
+	
+	<style name="MyDialogStyle">
+        <item name="android:windowBackground">@android:color/transparent</item>
+        <item name="android:windowFrame">@null</item>
+        <item name="android:windowNoTitle">true</item>
+        <item name="android:windowIsFloating">true</item>
+        <item name="android:windowIsTranslucent">true</item>
+        <item name="android:windowContentOverlay">@null</item>
+        <item name="android:windowAnimationStyle">@android:style/Animation.Dialog</item>
+        <item name="android:backgroundDimEnabled">true</item>
+    </style>
+    
+	<!-- 主要是设置字体样式 -->
+	<style name="text_shadow">
+	    <item name="android:shadowColor">#55555555</item>  
+        <item name="android:shadowRadius">2</item>  
+        <item name="android:shadowDx">1</item>  
+        <item name="android:shadowDy">2</item>  
+	</style>
+	
+	
+	<style name="text_shadow_inset_style">
+	    <item name="android:shadowColor">#ffffff</item>  
+        <item name="android:shadowRadius">0</item>  
+        <item name="android:shadowDx">0</item>  
+        <item name="android:shadowDy">1</item>  
+	</style>
+	<!--  -->
+	<style name="Activity_anim_inout" parent="android:Theme.NoTitleBar">         
+       <item name="android:windowAnimationStyle">@style/AnimMoveInOut</item>       
+	</style>
+	
+	<style name="AnimMoveInOut" parent="@android:style/Animation.Activity">  
+    	<item name="android:activityOpenEnterAnimation">@anim/activity_right_in</item>  
+    	<item name="android:activityOpenExitAnimation">@anim/activity_left_out</item>        
+    	<item name="android:activityCloseEnterAnimation">@anim/activity_right_in</item>  
+    	<item name="android:activityCloseExitAnimation">@anim/activity_left_out</item> 
+	</style>
+	<!--  -->
+    <style name="myAppTheme" parent="@android:style/Theme">
+
+        <!-- 设置没有标题 -->
+        <item name="android:windowNoTitle">true</item>
+        <!-- 设置activity切换动画 -->
+        <item name="android:windowAnimationStyle">@style/activityAnimation</item>
+    </style>
+    <!-- animation 样式 -->
+    <style name="activityAnimation" parent="@android:style/Animation">
+        <item name="android:activityOpenEnterAnimation">@anim/slide_right_in</item>
+        <item name="android:activityOpenExitAnimation">@anim/slide_left_out</item>
+        <item name="android:activityCloseEnterAnimation">@anim/slide_left_in</item>
+        <item name="android:activityCloseExitAnimation">@anim/slide_right_out</item>
+    </style>
+
+    
+    <style name="dialog" parent="@android:style/Theme.Dialog">
+<!--         <item name="android:windowFrame">@null</item> -->
+<!--         <item name="android:windowIsFloating">true</item> -->
+<!--         <item name="android:windowIsTranslucent">false</item> -->
+        <item name="android:windowNoTitle">true</item>
+        <item name="android:windowBackground">@null</item>
+<!--         <item name="android:backgroundDimEnabled">false</item> -->
+    </style>
+</resources>

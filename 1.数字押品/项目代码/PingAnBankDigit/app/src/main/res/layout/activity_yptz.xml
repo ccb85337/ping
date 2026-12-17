@@ -1,0 +1,482 @@
+<?xml version="1.0" encoding="utf-8"?>
+<RelativeLayout xmlns:android="http://schemas.android.com/apk/res/android"
+    android:layout_width="match_parent"
+    android:layout_height="match_parent"
+    android:orientation="vertical"
+    android:background="#ffffee">
+    <RelativeLayout
+        android:id="@+id/LL1"
+        android:layout_width="fill_parent"
+        android:layout_height="50dp"
+        android:layout_marginLeft="0dp"
+        android:layout_marginRight="0dp"
+        android:paddingRight="0dp"
+        android:background="#FFFFFF"
+        android:gravity="left"
+        android:orientation="horizontal"
+        android:layout_alignParentTop="true">
+        <TextView
+            android:id="@+id/TvMenuTitle"
+            android:layout_width="wrap_content"
+            android:layout_height="wrap_content"
+            android:text="押品台账管理"
+            android:textColor="#ff6600"
+            android:layout_centerInParent="true"
+            android:textSize="20sp"
+            />
+
+
+        <Button
+            android:id="@+id/mainExit"
+            android:layout_width="wrap_content"
+            android:layout_height="match_parent"
+            android:layout_alignParentLeft="true"
+            android:layout_centerVertical="true"
+            android:gravity="center|right"
+            android:paddingRight="15dp"
+            android:textColor="#ACAEB2"
+            android:textSize="14sp"
+            android:background="@drawable/btn_background_acc_backbtn"
+            android:text="返回"
+            android:drawableLeft="@drawable/icon_back_to_parent_right_arrow"
+            android:onClick="mainExitOnClick"
+            />
+
+    </RelativeLayout>
+
+    <LinearLayout
+        android:id="@+id/nothing"
+        android:layout_below="@id/LL1"
+        android:layout_height="60sp"
+        android:layout_width="match_parent"
+        android:background="@drawable/img_theme_rank"
+        android:orientation="horizontal"
+        ></LinearLayout>
+
+    <LinearLayout
+        android:layout_width="fill_parent"
+        android:layout_height="fill_parent"
+        android:orientation="vertical"
+        android:gravity="center"
+        android:layout_below="@id/nothing"
+        android:background="@drawable/bg_panel_gray_border_white_in">
+
+        <LinearLayout
+            android:layout_width="fill_parent"
+            android:layout_height="0dp"
+            android:orientation="horizontal"
+            android:gravity="center"
+            android:layout_weight="1"
+            >
+
+            <LinearLayout
+                android:layout_width="1sp"
+                android:layout_height="match_parent"
+                android:background="#ededed" >
+            </LinearLayout>
+
+            <RelativeLayout
+                android:onClick="PLInBatchBtnOnClick"
+                android:id="@+id/PLInBatch"
+                android:layout_width="0dp"
+                android:layout_height="match_parent"
+                android:layout_weight="1"
+                android:background="@drawable/menu_button"
+                android:clickable="true"
+                android:focusable="true" >
+
+                <Button
+                    android:id="@+id/btn_in_batch"
+                    android:layout_width="wrap_content"
+                    android:layout_height="wrap_content"
+                    android:layout_centerInParent="true"
+                    android:background="@null"
+                    android:clickable="false"
+                    android:drawableTop="@drawable/icon_acc_menu_in"
+                    android:enabled="false"
+                    android:text="@string/PLInBatch"
+                    android:textColor="#777777"
+                    android:textSize="16sp" />
+            </RelativeLayout>
+
+            <!-- 竖直分割线 -->
+            <LinearLayout
+                android:layout_width="1sp"
+                android:layout_height="match_parent"
+                android:background="#ededed" >
+            </LinearLayout>
+
+            <RelativeLayout
+                android:onClick="PLOutBatchBtnOnClick"
+                android:id="@+id/PLOutBatch"
+                android:layout_width="0dp"
+                android:layout_height="match_parent"
+                android:layout_weight="1"
+                android:background="@drawable/menu_button"
+                android:clickable="true"
+                android:focusable="true" >
+
+                <Button
+                    android:id="@+id/btn_out_batch"
+                    android:layout_width="wrap_content"
+                    android:layout_height="wrap_content"
+                    android:layout_centerInParent="true"
+                    android:background="@null"
+                    android:clickable="false"
+                    android:drawableTop="@drawable/icon_acc_menu_out"
+                    android:enabled="false"
+                    android:text="@string/PLOutBatch"
+                    android:textColor="#777777"
+                    android:textSize="16sp" />
+            </RelativeLayout>
+
+            <!-- 竖直分割线 -->
+            <LinearLayout
+                android:layout_width="1sp"
+                android:layout_height="match_parent"
+                android:background="#ededed" >
+            </LinearLayout>
+
+            <RelativeLayout
+                android:onClick="PLBorrowBatchBtnOnClick"
+                android:id="@+id/PLBorrowBatch"
+                android:layout_width="0dp"
+                android:layout_height="match_parent"
+                android:layout_weight="1"
+                android:background="@drawable/menu_button"
+                android:clickable="true"
+                android:focusable="true" >
+
+                <Button
+                    android:id="@+id/btn_borrow_batch"
+                    android:layout_width="wrap_content"
+                    android:layout_height="wrap_content"
+                    android:layout_centerInParent="true"
+                    android:background="@null"
+                    android:clickable="false"
+                    android:drawableTop="@drawable/icon_acc_menu_out"
+                    android:enabled="false"
+                    android:text="@string/PLBorrowBatch"
+                    android:textColor="#777777"
+                    android:textSize="16sp" />
+            </RelativeLayout>
+
+        </LinearLayout>
+        <!-- 水平分割线 -->
+        <LinearLayout
+            android:layout_height="1dp"
+            android:layout_width="match_parent"
+            android:background="#ededed"
+            ></LinearLayout>
+
+        <LinearLayout
+            android:layout_height="1dp"
+            android:layout_width="match_parent"
+            android:background="#ededed"
+            ></LinearLayout>
+        <LinearLayout
+            android:layout_width="fill_parent"
+            android:layout_height="0dp"
+            android:orientation="horizontal"
+            android:gravity="center"
+            android:layout_weight="1">
+
+            <RelativeLayout
+                android:onClick="PLReturnBatchBtnOnClick"
+                android:id="@+id/PLReturnBatch"
+                android:layout_width="0dp"
+                android:layout_height="match_parent"
+                android:layout_weight="1"
+                android:background="@drawable/menu_button"
+                android:clickable="true"
+                android:focusable="true" >
+
+                <Button
+                    android:id="@+id/btn_return_batch"
+                    android:layout_width="wrap_content"
+                    android:layout_height="wrap_content"
+                    android:layout_centerInParent="true"
+                    android:background="@null"
+                    android:clickable="false"
+                    android:drawableTop="@drawable/icon_acc_menu_in"
+                    android:enabled="false"
+                    android:text="@string/PLReturnBatch"
+                    android:textColor="#777777"
+                    android:textSize="16sp" />
+            </RelativeLayout>
+
+            <LinearLayout
+                android:layout_height="match_parent"
+                android:layout_width="1sp"
+                android:background="#ededed"
+                ></LinearLayout>
+
+            <RelativeLayout
+                android:onClick="inventoryImBtnOnClick"
+                android:layout_width="0dp"
+                android:layout_height="match_parent"
+                android:layout_weight="1"
+                android:background="@drawable/menu_button"
+                android:clickable="true"
+                android:focusable="true"
+                android:id="@+id/inventoryImBtn"
+                >
+                <Button
+                    android:id="@+id/btn_inventory"
+                    android:layout_width="wrap_content"
+                    android:layout_height="wrap_content"
+                    android:text="@string/gdInventory"
+
+                    android:textSize="16sp"
+                    android:textColor="#777777"
+                    android:drawableTop="@drawable/icon_acc_menu_inventory"
+                    android:layout_centerInParent="true"
+                    android:background="@null"
+                    android:clickable="false"
+                    android:enabled="false"
+                    />
+            </RelativeLayout>
+
+            <LinearLayout
+                android:layout_height="match_parent"
+                android:layout_width="1sp"
+                android:background="#ededed"
+                ></LinearLayout>
+
+            <RelativeLayout
+                android:onClick="positionImBtnOnClick"
+                android:layout_width="0dp"
+                android:layout_height="match_parent"
+                android:layout_weight="1"
+                android:background="@drawable/menu_button"
+                android:clickable="true"
+                android:focusable="true"
+                android:id="@+id/BtnSearch"
+                >
+                <Button
+                    android:id="@+id/btn_search"
+                    android:layout_width="wrap_content"
+                    android:layout_height="wrap_content"
+
+                    android:text="@string/PLSearch"
+                    android:textSize="16sp"
+                    android:textColor="#777777"
+                    android:drawableTop="@drawable/icon_search"
+                    android:layout_centerInParent="true"
+                    android:background="@null"
+                    android:clickable="false"
+                    android:enabled="false"
+                    />
+            </RelativeLayout>
+            <!--
+              <Button
+                  android:id="@+id/BtnEmpty"
+                  android:layout_width="0dp"
+                  android:layout_height="match_parent"
+                   android:layout_weight="1"
+                   android:background="#ffffee"
+                   android:clickable="false"
+                   android:enabled="false"
+                  />
+            -->
+            <!--
+            <Button
+                android:id="@+id/BtnTransfer"
+                android:layout_width="0dp"
+                android:layout_height="match_parent"
+                 android:layout_weight="1"
+                android:text="@string/accTransfer"
+                android:onClick="inventoryImBtnOnClick"
+                android:textSize="16sp"
+                android:textColor="#777777"
+                   android:paddingTop="25sp"
+                android:paddingBottom="25sp"
+                   android:paddingLeft="12sp"
+                   android:paddingRight="12sp"
+                   android:background="@drawable/btn_acc_menu"
+                   android:drawableTop="@drawable/icon_acc_menu_transfer"
+                   android:clickable="false"
+                android:enabled="false"
+                />
+                -->
+        </LinearLayout>
+
+        <!-- 水平分割线 -->
+        <LinearLayout
+            android:layout_height="1dp"
+            android:layout_width="match_parent"
+            android:background="#ededed"
+            ></LinearLayout>
+
+        <LinearLayout
+            android:layout_height="1dp"
+            android:layout_width="match_parent"
+            android:background="#ededed"
+            ></LinearLayout>
+
+        <LinearLayout
+            android:layout_width="fill_parent"
+            android:layout_height="0dp"
+            android:orientation="horizontal"
+            android:gravity="center"
+            android:layout_weight="1"
+            >
+
+            <RelativeLayout
+                android:onClick="shelveImBtnOnClick"
+                android:layout_width="0dp"
+                android:layout_height="match_parent"
+                android:layout_weight="1"
+                android:background="@drawable/menu_button"
+                android:clickable="true"
+                android:focusable="true"
+                android:id="@+id/BtnBinding"
+                >
+                <Button
+                    android:id="@+id/btn_binding"
+                    android:layout_width="wrap_content"
+                    android:layout_height="wrap_content"
+                    android:layout_weight="1"
+                    android:text="@string/gdBinding"
+
+                    android:textSize="16sp"
+                    android:textColor="#777777"
+                    android:drawableTop="@drawable/icon_acc_menu_binding"
+                    android:layout_centerInParent="true"
+                    android:background="@null"
+                    android:clickable="false"
+                    android:enabled="false"
+                    />
+
+            </RelativeLayout>
+
+            <LinearLayout
+                android:layout_height="match_parent"
+                android:layout_width="1sp"
+                android:background="#ededed"
+                ></LinearLayout>
+
+            <RelativeLayout
+                android:onClick="inventoryLossImBtnOnClick"
+                android:layout_width="0dp"
+                android:layout_height="match_parent"
+                android:layout_weight="1"
+                android:background="@drawable/menu_button"
+                android:clickable="true"
+                android:focusable="true"
+                android:id="@+id/inventoryLossImBtn"
+                >
+                <Button
+                    android:id="@+id/btn_inventory_loss"
+                    android:layout_width="wrap_content"
+                    android:layout_height="wrap_content"
+                    android:text="@string/gdInventoryLoss"
+
+                    android:textSize="16sp"
+                    android:textColor="#777777"
+                    android:drawableTop="@drawable/icon_acc_menu_inventory"
+                    android:layout_centerInParent="true"
+                    android:background="@null"
+                    android:clickable="false"
+                    android:enabled="false"
+                    />
+            </RelativeLayout>
+
+            <LinearLayout
+                android:layout_height="match_parent"
+                android:layout_width="1sp"
+                android:background="#ededed"
+
+                ></LinearLayout>
+
+            <RelativeLayout
+                android:layout_width="0dp"
+                android:layout_height="match_parent"
+                android:layout_weight="1"
+                android:background="@drawable/menu_button"
+                android:visibility="invisible"
+                android:clickable="true"
+                android:focusable="true" >
+
+                <Button
+                    android:layout_width="wrap_content"
+                    android:layout_height="wrap_content"
+                    android:layout_centerInParent="true"
+                    android:background="@null"
+                    android:clickable="false"
+                    android:drawableTop="@drawable/icon_acc_menu_out"
+                    android:enabled="false"
+                    android:text="@string/PLBorrowBatch"
+                    android:textColor="#777777"
+                    android:textSize="16sp" />
+            </RelativeLayout>
+
+        </LinearLayout>
+        <!--
+        <LinearLayout
+                android:layout_width="fill_parent"
+                android:layout_height="0dp"
+                android:orientation="horizontal"
+                android:gravity="center"
+                android:layout_weight="1">
+
+                <Button
+                    android:id="@+id/BtnSettingAdvance"
+                    android:layout_width="0dp"
+                    android:layout_height="match_parent"
+                     android:layout_weight="1"
+                    android:onClick="returnImBtnOnClick"
+                    android:text="@string/accSettingAdvance"
+                    android:textSize="16sp"
+                    android:textColor="#777777"
+                    android:paddingTop="25sp"
+                    android:paddingBottom="25sp"
+                       android:paddingLeft="12sp"
+                       android:paddingRight="12sp"
+                       android:background="@drawable/btn_acc_menu"
+                       android:drawableTop="@drawable/icon_setting_2"
+                    />
+
+        </LinearLayout>
+        -->
+    </LinearLayout>
+    <!-- 数据加载中动画界面 -->
+    <RelativeLayout
+        android:id="@+id/loading_con"
+        android:layout_width="match_parent"
+        android:layout_height="match_parent"
+        android:background="#66222222"
+        android:visibility="gone"
+        android:clickable="true"
+        >
+        <RelativeLayout
+            android:layout_height="160sp"
+            android:layout_width="160sp"
+            android:background="@drawable/bg_loading_con"
+            android:layout_centerInParent="true"
+            >
+            <View
+                android:id="@+id/directsend_loading_view"
+                android:layout_width="60dp"
+                android:layout_height="60dp"
+                android:layout_gravity="center"
+                android:visibility="gone"
+                android:background="@drawable/data_loading"
+                android:layout_centerInParent="true"
+                />
+            <TextView
+                android:layout_height="wrap_content"
+                android:layout_width="match_parent"
+                android:text="请稍候......"
+                android:textColor="#FFFFFF"
+                android:layout_below="@id/directsend_loading_view"
+                android:layout_marginTop="10dp"
+                android:textSize="15dp"
+                android:gravity="center"
+                android:layout_marginBottom="10sp"
+                android:layout_marginLeft="10sp"
+                android:layout_marginRight="10sp"
+                />
+        </RelativeLayout>
+    </RelativeLayout>
+</RelativeLayout>

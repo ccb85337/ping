@@ -1,0 +1,235 @@
+<?xml version="1.0" encoding="utf-8"?>
+<RelativeLayout xmlns:android="http://schemas.android.com/apk/res/android"
+    android:layout_width="match_parent"
+    android:layout_height="match_parent"
+    android:background="#dcdcdc"
+    android:orientation="vertical"
+    android:padding="0dp" >
+
+    <LinearLayout
+        android:id="@+id/LL1"
+        android:layout_width="fill_parent"
+        android:layout_height="50dp"
+        android:layout_alignParentTop="true"
+        android:layout_marginLeft="0dp"
+        android:layout_marginRight="0dp"
+        android:background="#ffffff"
+        android:gravity="center_vertical"
+        android:orientation="horizontal" >
+
+        <Button
+            android:id="@+id/BtnBack"
+            android:layout_width="0dp"
+            android:layout_height="fill_parent"
+            android:layout_weight="1.5"
+            android:background="@drawable/btn_background_acc_backbtn"
+            android:drawableLeft="@drawable/icon_back_to_parent_right_arrow"
+            android:gravity="center|right"
+            android:paddingRight="15dp"
+            android:text="返回"
+            android:textColor="#ACAEB2"
+            android:textSize="14sp" />
+
+        <TextView
+            android:id="@+id/inputTitle"
+            android:layout_width="0dp"
+            android:layout_height="wrap_content"
+            android:layout_weight="4"
+            android:gravity="center"
+            android:text="公贷押品管理"
+            android:textColor="#ff6600"
+            android:textSize="20sp" />
+
+        <Button
+            android:layout_width="0dp"
+            android:layout_height="fill_parent"
+            android:layout_weight="1.5"
+            android:background="#ffffff"
+            android:text=""
+            android:textColor="#F24C51"
+            android:textSize="14sp" />
+    </LinearLayout>
+
+   <LinearLayout
+        android:id="@+id/TvInfoCon"
+        android:layout_width="match_parent"
+        android:layout_height="wrap_content"
+        android:layout_below="@id/LL1"
+        android:orientation="horizontal" >
+    </LinearLayout>
+
+    <RelativeLayout
+        android:id="@+id/insh_rel1"
+        android:layout_width="fill_parent"
+        android:layout_height="wrap_content"
+        android:layout_below="@id/TvInfoCon"
+        android:background="#dcdcdc"
+        android:paddingLeft="0dp"
+        android:paddingRight="0dp" >
+        
+        <LinearLayout
+            android:id="@+id/LLPlanIdTitleCon"
+            android:layout_alignParentTop="true"
+            android:layout_width="match_parent"
+            android:layout_height="wrap_content"
+            android:padding="6dp"
+            android:background="#ff5500"
+            android:orientation="horizontal">
+            <TextView 
+                android:id="@+id/TvPlanId"
+                android:text="plan id"
+                android:layout_width="match_parent"
+                android:layout_height="wrap_content"
+                android:layout_weight="1"
+                android:lines="1"
+                android:ellipsize="end"
+                android:textSize="14dp"
+                android:textColor="#ffffff"
+                android:textStyle="bold"
+                />
+            <Button
+            	android:id="@+id/BtnRefresh"
+        		android:layout_width="wrap_content"
+            	android:layout_height="wrap_content"
+            	android:text="刷新"
+            	android:textColor="#ffffff"
+            	android:layout_alignParentRight="true"
+            	android:background="@null"
+                android:textSize="14dp"
+            	android:layout_centerVertical="true"
+            	android:paddingLeft="5dp"
+            	android:paddingRight="5dp"
+            ></Button>
+        </LinearLayout>
+
+        <LinearLayout
+            android:layout_below="@id/LLPlanIdTitleCon"
+            android:layout_width="match_parent"
+            android:layout_height="wrap_content"
+            android:orientation="horizontal"
+            android:paddingBottom="4dp"
+            android:paddingLeft="4dp"
+            android:paddingRight="4dp"
+            android:paddingTop="4dp" >      
+
+            <LinearLayout
+                android:layout_width="wrap_content"
+                android:layout_height="wrap_content"
+                android:orientation="horizontal" 
+                android:layout_marginLeft="6dp">
+
+                <TextView
+                    android:layout_width="wrap_content"
+                    android:layout_height="wrap_content"
+                    android:text="待处理: "
+                    android:textColor="#aaaaaa"
+                    android:textSize="10dp" />
+
+                <TextView
+                    android:id="@+id/TvUnhandle"
+                    android:layout_width="wrap_content"
+                    android:layout_height="wrap_content"
+                    android:gravity="center"
+                    android:text="0"
+                    android:textColor="#333333"
+                    android:textSize="18dp" />
+            </LinearLayout>
+
+            <LinearLayout
+                android:layout_width="wrap_content"
+                android:layout_height="wrap_content"
+                android:orientation="horizontal"
+                android:layout_marginLeft="6dp" >
+
+                <TextView
+                    android:layout_width="wrap_content"
+                    android:layout_height="wrap_content"
+                    android:text="已扫描: "
+                    android:textColor="#aaaaaa"
+                    android:textSize="10dp" />
+
+                <TextView
+                    android:id="@+id/TvScaned"
+                    android:layout_width="wrap_content"
+                    android:layout_height="wrap_content"
+                    android:gravity="center"
+                    android:text="0"
+                    android:textColor="#ff5500"
+                    android:textSize="18dp" />
+            </LinearLayout>
+        </LinearLayout>
+    </RelativeLayout>
+
+    <RelativeLayout
+        android:id="@+id/insh_rl5"
+        android:layout_width="fill_parent"
+        android:layout_height="wrap_content"
+        android:layout_above="@+id/BtnContainer"
+        android:layout_below="@id/insh_rel1"
+        android:paddingBottom="0dp"
+        android:paddingLeft="2dp"
+        android:paddingRight="2dp" >
+
+        <!-- 分割线 -->
+
+        <ListView
+            android:id="@+id/LvLoan"
+            android:layout_width="fill_parent"
+            android:layout_height="fill_parent"
+            android:divider="#00000000"
+            android:dividerHeight="4dp"
+            android:listSelector="@null" />
+    </RelativeLayout>
+
+    <LinearLayout
+        android:id="@+id/BtnContainer"
+        android:layout_width="match_parent"
+        android:layout_height="wrap_content"
+        android:layout_alignParentBottom="true"
+        android:background="#888888"
+        android:orientation="vertical" >
+
+      <LinearLayout
+            android:layout_width="match_parent"
+            android:layout_height="wrap_content"
+            android:clickable="true"
+            android:focusable="true"
+            android:focusableInTouchMode="true"
+            android:orientation="horizontal"
+            android:padding="4dp" >
+
+           <TextView 
+              	android:layout_width="match_parent"
+            	android:layout_height="wrap_content"
+            	android:layout_weight="1" 
+            	android:text="RFID"
+            	android:textColor="#ffffff"
+               />
+
+            <Button
+                android:id="@+id/BtnScan"
+                android:layout_width="60dp"
+                android:layout_height="40dp"
+                android:layout_marginLeft="4sp"
+                android:background="@drawable/btn_acc_op_pressed"
+                android:text="扫描"
+                android:textColor="#ffffff" />
+
+
+            <Button
+                android:id="@+id/BtnSubmit"
+                android:layout_width="60dp"
+                android:layout_height="40dp"
+                android:layout_alignParentLeft="true"
+                android:layout_marginLeft="4sp"
+                android:background="@drawable/btn_acc_op_pressed"
+                android:text="提交"
+                android:textColor="#ffffff" />
+        </LinearLayout>
+    </LinearLayout>
+
+    <!-- 数据加载中动画界面 -->
+
+    <include layout="@layout/animation_loading" />
+
+</RelativeLayout>

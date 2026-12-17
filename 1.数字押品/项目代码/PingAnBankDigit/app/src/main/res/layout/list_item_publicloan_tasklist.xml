@@ -1,0 +1,52 @@
+<?xml version="1.0" encoding="utf-8"?>
+<LinearLayout xmlns:android="http://schemas.android.com/apk/res/android"
+    android:layout_width="match_parent"
+    android:layout_height="wrap_content"
+    android:background="@drawable/bg_list_item_applylist"
+    android:orientation="vertical"
+    android:paddingBottom="16dp"
+    android:paddingTop="16dp"
+    android:paddingLeft="6dp"
+    android:paddingRight="6dp" >
+	<LinearLayout 
+	    android:layout_height="12dp"
+        android:layout_width="match_parent"
+        ></LinearLayout>
+    <LinearLayout 
+        android:id="@+id/LLPlanItem"
+        android:orientation="horizontal"
+        android:layout_height="wrap_content"
+        android:layout_width="match_parent"
+        android:paddingLeft="5dp"
+        android:paddingRight="5dp"
+        >
+        <TextView
+            android:id="@+id/TvPlanId"
+            android:layout_height="wrap_content"
+            android:layout_width="match_parent"
+            android:layout_weight="1"
+            android:text="test"
+            android:textColor="#FF5500"
+            android:textSize="13dp"
+            android:lines="1"
+            android:ellipsize="end"
+            android:textStyle="bold"
+            >
+        </TextView>
+        
+        <TextView
+            android:id="@+id/TvPlanStatus"
+            android:layout_height="wrap_content"
+            android:layout_width="wrap_content"
+            android:text="状态"
+            android:textSize="13dp"
+            android:textColor="#555555"
+            >
+        </TextView>
+    </LinearLayout>
+
+    <LinearLayout 
+	    android:layout_height="12dp"
+        android:layout_width="match_parent"
+        ></LinearLayout>
+</LinearLayout>
